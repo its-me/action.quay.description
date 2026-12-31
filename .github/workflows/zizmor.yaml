@@ -18,4 +18,4 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
           persist-credentials: false
-      - uses: its-me/action.zizmor@f71a77a8a3ad1d3be1abc5a998b73945a4c7aee8 # v1.0.7
+      - uses: its-me/action.zizmor@d9585231ca5474d1a9dc2855d752fa081276a544 # v1.0.8
